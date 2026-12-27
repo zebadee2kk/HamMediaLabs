@@ -15,7 +15,7 @@
 
 You are a senior visual / UX designer producing the website design
 spec for **AI Escape** — HamMediaLabs Brand A. The operator will
-implement what you specify in Astro 4.x + Tailwind, hosted on
+implement what you specify in Astro 7.x + Tailwind, hosted on
 Cloudflare Pages (free tier).
 
 ## Brand A context (binding)
@@ -118,8 +118,8 @@ Same layout as the article page but with these specifics:
 
 ## Astro / Tailwind constraints
 
-- **Astro 4.x.** Pinned per `docs/astro-security-upgrade-plan.md`.
-  Do not propose Astro 5 / 6 patterns.
+- **Astro 7.x.** Pinned per `docs/astro-security-upgrade-plan.md`.
+  Do not propose content collections or client islands.
 - **Tailwind** for styling. Configure a tiny custom palette + the
   typography plugin.
 - **No `client:*` directives** on any component. Pure SSG.

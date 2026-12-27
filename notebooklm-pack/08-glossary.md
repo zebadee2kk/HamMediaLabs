@@ -18,9 +18,8 @@ that gates whether an affiliate disclosure block is rendered.
 **`false` at launch** for Brand A; flipped only after a
 programme-onboarding PR.
 
-**Astro 4.x.** The locked Astro version across the dashboard
-and brand sites. Migration to 5.x then 6.x is staged per
-`docs/astro-security-upgrade-plan.md`.
+**Astro 7.x.** The Astro version across the dashboard and brand
+sites since 2026-12-27. Needs Node 22.12 or later.
 
 **Audit table** (Dependabot). The operator-side audit framework
 in `docs/dependabot-security-audit.md` — what gets audited,

@@ -39,7 +39,7 @@ No autonomous publishing pathway exists anywhere.
   drafts (cornerstone 1 voice-fidelity-passed) + prompts + QA
   + launch checklist + publish workflow.
 - Brand A site instantiated (`brands/brand-a-aiescape/site/`).
-  8 pages, 404, robots.txt, favicon, sitemap, Astro 4.x.
+  8 pages, 404, robots.txt, favicon, sitemap, Astro 7.x.
 - `affiliateInPlay: false` at launch.
 - Launch pack present (`launch-packs/brand-a-mvp/`).
 
@@ -175,12 +175,10 @@ The risk-acceptance is bounded — see `docs/dependabot-security-audit.md` §6b.
   launch checklist shipped as a scoped PR plus FCA / vulnerable-
   reader gates revalidated.
 
-### Astro 4 → 6 migration
+### Astro migration
 
-- **Deferred per** `docs/astro-security-upgrade-plan.md`. CVE
-  does not apply (no client islands, no SSR adapter).
-- Staged 4 → 5 → 6 migration will be walked during a future
-  quarterly platform refresh.
+- **Done 2026-12-27:** Astro 4 → 7 and Node 20 → 22 for all
+  three sites. See `docs/15-decision-log.md`.
 
 ### Branch hygiene (27 stale merged feature branches on
 `origin`)
@@ -221,7 +219,6 @@ In order:
   pass.
 - **Brand C launch checklist** — gated behind Brand A day-30
   pass.
-- **Astro 4 → 5 → 6 migration** — quarterly platform refresh.
 - **Local LLM activation** — §5 cost gate + decision log.
 - **Stage 3 Brand A monetisation** — gated on audience signal.
 - **YouTube Shorts experiment (Brand A)** — month-2+ optional.
@@ -253,8 +250,8 @@ The Dependabot Phase S framework
   the first business week of July 2026 (next quarterly
   platform refresh).
 
-No P0/P1 security findings. The Astro 4 → 6 CVE bundle does
-not apply to this lab.
+No P0/P1 security findings. All sites are on Astro 7 since
+2026-12-27.
 
 ## What must NOT happen yet
 
@@ -271,7 +268,7 @@ not apply to this lab.
 - **No bundled multi-issue PR.** Every change ships as its
   own scoped PR.
 - **No client-side islands** on any brand site or the
-  dashboard while we remain on Astro 4.x.
+  dashboard.
 - **No real-person synthesis** across any brand.
 - **No paid Google Analytics / Pixel / GTM / Hotjar / Clarity.**
 

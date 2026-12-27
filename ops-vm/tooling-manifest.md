@@ -19,7 +19,7 @@
 | UFW | distro default | apt | Same. |
 | `fail2ban` | distro default | apt | Same. |
 | Tailscale | latest stable | tailscale.com installer | Tailscale's installer always pulls the latest stable; auto-updates enabled. |
-| Node.js | **20.x LTS** | NodeSource `setup_20.x` | Matches `.github/workflows/ci.yml` `node-version: '20'`. |
+| Node.js | **22.x LTS** | NodeSource `setup_22.x` | Matches `.github/workflows/ci.yml` `node-version: '22'`. |
 | npm | bundled with Node 20 | n/a | Bundled. |
 | git | distro default | apt | Receives updates. |
 | GitHub CLI (`gh`) | distro default | apt | Updates via apt; CLI stays compatible across minor versions. |

@@ -63,6 +63,10 @@ Key choices:
   blast-radius scoped per PR.
 - **Grouped patch / minor** updates per ecosystem so we don't get
   separate PRs for every transitive bump.
+- **A `security` group per ecosystem** (`applies-to: security-updates`,
+  minor and patch). Groups cover version updates only by default, so
+  without it each security fix opens its own PR. Added 2026-12-27; the
+  live file is `.github/dependabot.yml`.
 - **Major bumps are ungrouped on purpose** (Dependabot opens one
   PR per major); we route them through the staged plan.
 - **`github-actions`** ecosystem updated monthly.

@@ -66,7 +66,7 @@ tools", no "you NEED to use…", no urgency, no hype.
 - Five cornerstone briefs drafted; cornerstone #1 is draft-ready
   and has passed voice-fidelity QA.
 - Site instantiated (`brands/brand-a-aiescape/site/`), eight
-  pages, Astro 4.x, ready to build.
+  pages, Astro 7.x, ready to build.
 - Launch pack present (`launch-packs/brand-a-mvp/`).
 - `affiliateInPlay: false` at launch. No affiliate disclosure
   rendered.

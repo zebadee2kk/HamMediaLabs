@@ -24,8 +24,8 @@ already known at the time of writing.
 | Package surface | Where | Runtime / dev | Notes |
 |---|---|---|---|
 | Root `package.json` | `/package.json` | dev-only (Node) | typescript, @types/node, tsx. Used for tsc + tests + CLI scripts. No runtime dependency in production. |
-| Dashboard `package.json` | `/dashboards/app/package.json` | build-time + SSG runtime | `astro` ^4.16.0. Static-rendered output; consumed in production by the dashboard's Cloudflare Pages site. |
-| Brand template `package.json` | `/brands/templates/site/package.json` | build-time + SSG runtime | `astro` ^4.16.0. Becomes the seed for every brand site. |
+| Dashboard `package.json` | `/dashboards/app/package.json` | build-time + SSG runtime | `astro` ^7.5.3. Static-rendered output; consumed in production by the dashboard's Cloudflare Pages site. |
+| Brand template `package.json` | `/brands/templates/site/package.json` | build-time + SSG runtime | `astro` ^7.5.3. Becomes the seed for every brand site. |
 
 There are **three** `package.json` files. The root has near-zero
 direct runtime exposure (tsx is dev/CLI; typescript + @types/node
@@ -142,12 +142,10 @@ S3 and route through §4.
 
 Major upgrades, per the issue scope:
 
-- **Node engine** — currently the CI matrix targets Node 20.
-  Astro 6 will require Node 22.12+. The engine bump is its **own
-  PR** when the Astro bump is sequenced.
-- **Astro** — staged 4 → 5 → 6 path in
-  `docs/astro-security-upgrade-plan.md` §6. Each major is its
-  own PR.
+- **Node engine** — CI uses Node 22 since 2026-12-27; Astro 7 needs
+  22.12 or later.
+- **Astro** — on Astro 7 since 2026-12-27. Later majors are
+  hand-written PRs that compare the built pages before and after.
 - **Vite** — bumped as a transitive when Astro moves; we do not
   bump Vite independently of Astro.
 - **Build tooling (rollup / esbuild / tsx)** — separate PRs only
@@ -158,6 +156,13 @@ Reconciliation rule: **no bundled major-bump PR**. Dependabot's
 default bundling is overridden by §3.1.
 
 ## 5. Suppression register
+
+> **2026-12-27:** both Astro rows below are resolved by the move to Astro 7
+> (see `docs/15-decision-log.md`). Open row since then:
+>
+> | Package | Severity | Reason for suppression | Re-review |
+> |---|---|---|---|
+> | css-what <=8.0.0, domutils <=4.0.2 (through astro → svgo → css-select) | High | npm offers no fix except going back to Astro 5. The code parses SVG at build time, and we only build our own files. | 2027-03-27, or when svgo or Astro ships a fix |
 
 Vulnerabilities we explicitly do **not** patch (yet) live here
 with a reason and a re-review date.

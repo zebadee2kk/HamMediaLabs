@@ -125,17 +125,17 @@ ssh richard@hydra-ops-vm "echo OK"  # from operator's laptop
 
 ## 4. Core toolchain
 
-The Ops VM mirrors CI: Node 20 LTS, `tsx`, npm, git, gh, gitleaks,
+The Ops VM mirrors CI: Node 22 LTS, `tsx`, npm, git, gh, gitleaks,
 Cloudflare Wrangler, Docker.
 
-### 4.1 Node.js LTS (matches `.github/workflows/ci.yml` `node-version: '20'`)
+### 4.1 Node.js LTS (matches `.github/workflows/ci.yml` `node-version: '22'`)
 
 ```bash
-# NodeSource 20.x repo
-curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
+# NodeSource 22.x repo
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt -y install nodejs
 
-node --version  # v20.x.x
+node --version  # v22.x.x (22.12 or later)
 npm --version
 ```
 

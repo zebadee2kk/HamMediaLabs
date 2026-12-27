@@ -136,8 +136,8 @@ items immediately above.
 specific launch checklist (does not yet exist; will be
 authored as a future scoped PR after Brand A's day-30 result).
 
-**Dependency / security blockers:** none P0/P1. Astro 4 → 6
-deferred per `docs/astro-security-upgrade-plan.md`. Dependabot
+**Dependency / security blockers:** none P0/P1. All
+sites are on Astro 7 since 2026-12-27. Dependabot
 audit framework is in place (`docs/dependabot-security-audit.md`).
 
 **Repo hygiene blocker:** 27 merged feature branches remain on

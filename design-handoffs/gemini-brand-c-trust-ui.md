@@ -137,7 +137,7 @@ compatible affiliate links per `qa/affiliate-redlines.md`):
 
 ## Astro / Tailwind constraints
 
-- **Astro 4.x.** No client islands.
+- **Astro 7.x.** No client islands.
 - **Tailwind.** Reuse the Brand A starter palette as a base, mute
   it for Brand C.
 - **No external trackers / pixels.**

@@ -14,9 +14,8 @@
 
 ## 1. Repo compatibility
 
-- [ ] Output uses **Astro 4.x** syntax. No Astro 5 / 6 features
-      (no `import.meta.glob` replacements for `Astro.glob`, no
-      `getCollection` API changes, no `ClientRouter`).
+- [ ] Output uses **Astro 7.x** syntax, with no content
+      collections (`getCollection`) and no `ClientRouter`.
 - [ ] No `client:*` directives anywhere. (CVE exposure per
       `docs/astro-security-upgrade-plan.md`.)
 - [ ] No `Astro.glob()`.

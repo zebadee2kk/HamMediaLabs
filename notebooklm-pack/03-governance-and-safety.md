@@ -287,7 +287,7 @@ compliance.
 ### What Gemini is allowed to do
 
 - Produce visual design specs in Markdown.
-- Produce Astro + Tailwind starter code (Astro 4.x pin
+- Produce Astro + Tailwind starter code (Astro 7.x pin
   respected).
 - Produce mockup descriptions in prose (Gemini Free is text-
   first).

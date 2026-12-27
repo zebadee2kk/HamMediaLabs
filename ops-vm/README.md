@@ -111,7 +111,7 @@ Using it has three benefits over a personal machine:
 
 - All launch evidence lands in the same `~/launch-evidence/`
   folder, ready to be PR'd into the repo's launch-pack folder.
-- The VM's environment is the same one CI uses (Node 20, same
+- The VM's environment is the same one CI uses (Node 22, same
   TS, same Astro 4.x), so "builds clean locally" matches CI.
 - The operator's personal machine stays out of the lab's
   secrets surface.

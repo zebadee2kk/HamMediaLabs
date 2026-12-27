@@ -1,5 +1,10 @@
 # Astro Security Upgrade Plan (response to Dependabot PR #12)
 
+> **Completed 2026-12-27.** All three Astro sites are on Astro 7 and Node 22,
+> in one hand-written PR instead of the stages in §6. The reasons and checks
+> are in the 2026-12-27 entry of `docs/15-decision-log.md`. The rest of this
+> document is the May 2026 analysis, kept for history.
+
 > **Status:** Decision document. PR #12 is **not** to be auto-merged. The
 > recommendation below is to **defer** the 4.x → 6.x jump and instead bump
 > to the latest 4.x patch, then plan 4 → 5 → 6 as a staged migration in
