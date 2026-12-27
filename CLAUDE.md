@@ -10,7 +10,7 @@ HamMediaLabs is a system for launching small AI-assisted media brands, measuring
 
 ## Checks
 
-Node 20 or later.
+Node 22.12 or later.
 
 ```sh
 npm install
