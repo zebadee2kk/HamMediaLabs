@@ -32,7 +32,7 @@
 
 ## 2. Site (Astro static)
 
-- [ ] **[BLOCKER]** Site built from `brands/templates/site/` and pinned to Astro `^4.16.0` (per `docs/astro-security-upgrade-plan.md`; no major bumps before launch).
+- [ ] **[BLOCKER]** Site built from `brands/templates/site/` and pinned to Astro `^7.5.3` (per `docs/astro-security-upgrade-plan.md`; no major bumps before launch).
 - [ ] **[BLOCKER]** `src/site.config.ts` populated with: brand name, tagline, operator name, operator contact route, jurisdiction, last-reviewed date.
 - [ ] **[PUBLIC]** Operator postal address added before newsletter signup or email marketing goes live. Not required if there is no newsletter capture in private/manual MVP.
 - [ ] **[BLOCKER]** `affiliateInPlay = false` at launch. Flipped to `true` only when the first affiliate goes live, in a separate reviewed change.

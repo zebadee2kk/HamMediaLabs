@@ -153,7 +153,7 @@ The Brand B archive site is **minimal** — an about page + a
 disclosure-compliant landing page + an archive of staged scripts.
 No video player embedded.
 
-- **Astro 4.x.** No client islands.
+- **Astro 7.x.** No client islands.
 - **Tailwind**; reuse the existing brand-site template.
 - **Compliance pages render the satire-variant AI-use disclosure**
   (per `docs/18-disclosure-templates.md` §3 satire variant).

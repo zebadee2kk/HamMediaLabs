@@ -101,7 +101,7 @@ HamMediaLabs/
 
 ### 2. HQ dashboard (`dashboards/app/`)
 
-Static Astro 4.x. **No client islands.** Data fetched in page
+Static Astro 7.x. **No client islands.** Data fetched in page
 frontmatter at build time via
 `dashboards/app/src/lib/supabase.ts`. Cloudflare Access at the
 perimeter; the dashboard itself does no auth.
@@ -135,7 +135,7 @@ zeros.
 
 Each brand instantiates the canonical
 `brands/templates/site/` starter. **One brand site per brand.**
-Astro 4.x. Cloudflare Pages. No SSR adapter. No client islands.
+Astro 7.x. Cloudflare Pages. No SSR adapter. No client islands.
 The Astro CVE that prompted Dependabot PR #12 / #70 (slot-name
 XSS on hydrated SSR components) **does not apply** because we
 have neither hydrated components nor an SSR adapter — verified
@@ -316,14 +316,12 @@ Hydra Core router ──▶ {Gemini, Groq, OpenRouter}
 
 ## Astro version posture
 
-**Pinned to Astro 4.x** across `dashboards/app/`,
-`brands/templates/site/`, and `brands/brand-a-aiescape/site/`.
-Dependabot PRs #12 and #70 propose Astro 4 → 6 bundles. Both
-are deferred per `docs/astro-security-upgrade-plan.md`. The
-CVE that drives the urgency (slot-name XSS on hydrated SSR
-components) does not apply to this lab; the migration will
-happen on the staged 4 → 5 → 6 path during a future quarterly
-platform refresh.
+**On Astro 7.x** across `dashboards/app/`,
+`brands/templates/site/`, and `brands/brand-a-aiescape/site/`,
+with Node 22.12 or later. All three moved from Astro 4 in one
+hand-written PR on 2026-12-27; see the decision log. Each site
+sets `compressHTML: true`, because the Astro 7 default removes
+the space between text and an inline link.
 
 ## What's deliberately NOT in this architecture
 

@@ -181,7 +181,7 @@ See `recovery-and-backup.md` for the full posture.
 ## 11. Patching / upgrade discipline
 
 - OS security updates: automatic via `unattended-upgrades`.
-- Node 20 LTS: stays pinned; upgrade only when the lab's CI
+- Node 22 LTS: stays pinned; upgrade only when the lab's CI
   upgrades.
 - Wrangler / gitleaks / gh: upgrade when a real reason exists
   (CVE in the tool, new required feature) — not on schedule.

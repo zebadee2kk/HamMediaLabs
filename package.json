@@ -5,7 +5,7 @@
   "description": "ProjectHydra — HamMediaLabs operating system (HQ + brand factory).",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12.0"
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
@@ -17,7 +17,7 @@
     "hml": "tsx core/cli/hml.ts"
   },
   "devDependencies": {
-    "@types/node": "^20.14.0",
+    "@types/node": "^22.20.8",
     "tsx": "^4.22.3",
     "typescript": "^5.5.0"
   }

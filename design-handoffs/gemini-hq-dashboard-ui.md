@@ -148,7 +148,7 @@ Sections (below cards):
 
 ## Astro / Tailwind constraints
 
-- **Astro 4.x.** No client islands.
+- **Astro 7.x.** No client islands.
 - **Tailwind** for styling; reuse the brand-site palette **as a
   starting point** but allow muted variants for dashboard cards.
 - **Server-rendered only.** Data is fetched in page frontmatter at

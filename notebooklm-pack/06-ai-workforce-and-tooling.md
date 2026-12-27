@@ -74,7 +74,7 @@ operator + Claude / Codex**.
 ### What Gemini is allowed to do
 
 - Produce a visual design spec (Markdown).
-- Produce Astro 4.x + Tailwind starter code (Astro pin
+- Produce Astro 7.x + Tailwind starter code (Astro pin
   respected).
 - Produce mockup descriptions in prose (Gemini Free is text-
   first).

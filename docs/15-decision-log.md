@@ -570,3 +570,21 @@ Manual `qa_event` logging is skipped under time pressure, making the pass-rate o
 
 ### Revisit date:
 2026-08-16 (Q3 platform refresh — check whether qa_event rows are actually being written) and at the first kill/hold/scale review with ≥4 weeks of QA data (consider whether a creative-quality input has earned a place in the scoring conversation).
+
+---
+
+### Date: 2026-12-27
+### Decision:
+Move all three Astro sites from Astro 4.16 to 7.5 and the repository from Node 20 to 22 in one hand-written PR, with the current patch versions of the other packages and the new majors of the checkout and setup-node actions. Set `compressHTML: true` in each `astro.config.mjs`. Add a `security` group to each npm entry in `.github/dependabot.yml`.
+
+### Reasoning:
+The staged plan in `docs/astro-security-upgrade-plan.md` had a revisit date of 2026-08-16 that passed without action, and npm audit now lists every Astro version up to 7.4.4 as critical, so stopping at 5 or 6 would not clear it. The three sites share the same small, static setup, so one PR with a page-by-page comparison is easier to review than three stages. That comparison showed that the Astro 7 default removes the space between text and an inline link ("See our" followed by the link); `compressHTML: true` restores it. Dependabot groups cover version updates only by default, so each security fix arrived as its own PR.
+
+### Alternatives considered:
+Stages 4 → 5 → 6 → 7 (rejected: the first stages stay inside the critical range). Merging the Dependabot PRs one by one (rejected: they conflict with each other and do not raise Node). Keeping the new whitespace default and adding explicit spaces to every page (rejected for now: easy to miss one, and every new brand copies the template).
+
+### Risks:
+npm audit still lists css-what and domutils, reached through svgo, with no forward fix; recorded in `docs/dependabot-security-audit.md` §5. A Cloudflare Pages project or Ops VM still set to Node 20 cannot build Astro 7; check both before the next deploy.
+
+### Revisit date:
+2027-03-27 (quarterly platform refresh), or when svgo or Astro ships a fix.
