@@ -54,6 +54,9 @@ conflict with the master plan, the master plan wins.
 ## Local LLMs
 - [local-llm-plan.md](./local-llm-plan.md) — capability matrix, cost-saving workflow map, router-integration proposal (LM Studio + Ollama), telemetry naming, evaluation rubric. Governance only — implementation deferred to a follow-up PR.
 
+## Digital avatar video pilot
+- [digital-avatar-video-pilot-plan.md](./digital-avatar-video-pilot-plan.md) — consent-gated 30–60s AI presenter pilot: provider research, production workflow, quality rubric, disclosure controls, scale/hold/kill criteria.
+
 ## Voice & content authenticity
 - [voice-authenticity-system.md](./voice-authenticity-system.md) — operational spec for the voice moat
 - [`/brands/templates/voice-template.md`](../brands/templates/voice-template.md) — canonical `voice.md` shape
