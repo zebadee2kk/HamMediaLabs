@@ -588,3 +588,21 @@ npm audit still lists css-what and domutils, reached through svgo, with no forwa
 
 ### Revisit date:
 2027-03-27 (quarterly platform refresh), or when svgo or Astro ships a fix.
+
+---
+
+### Date: 2026-12-28
+### Decision:
+Plan [one consent-gated digital avatar Short](./digital-avatar-video-pilot-plan.md) within the AI Escape experiment. Use only Richard's likeness and voice, with recorded consent and manual Tier 3 approval.
+
+### Reasoning:
+One practical video tests production effort, viewer retention, and audience trust before committing to a channel or buying recurring production capacity.
+
+### Alternatives considered:
+Direct-to-camera filming as the production-time baseline. A dedicated avatar channel can be reconsidered after a follow-up trial.
+
+### Risks:
+Likeness or voice misuse, unclear vendor retention, synthetic delivery that undermines trust, and a small audience sample. Require private assets, verified deletion, clear disclosure, and Richard's sign-off.
+
+### Revisit date:
+14 days after publication, or immediately upon consent withdrawal or a material incident.

@@ -56,6 +56,7 @@ conflict with the master plan, the master plan wins.
 
 ## Voice & content authenticity
 - [voice-authenticity-system.md](./voice-authenticity-system.md) — operational spec for the voice moat
+- [digital-avatar-video-pilot-plan.md](./digital-avatar-video-pilot-plan.md) — consent-gated AI Escape Shorts pilot
 - [`/brands/templates/voice-template.md`](../brands/templates/voice-template.md) — canonical `voice.md` shape
 - [`/brands/templates/house-examples-template.md`](../brands/templates/house-examples-template.md) — house-example slots
 - [`/playbooks/voice-fidelity-checklist.md`](../playbooks/voice-fidelity-checklist.md) — binding gate with read-aloud step

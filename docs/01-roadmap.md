@@ -18,6 +18,7 @@
 
 ## Phase 3 — Pilot brands, days 31-60
 - Launch 3 controlled brand experiments
+- Run the [digital avatar video pilot](./digital-avatar-video-pilot-plan.md) within AI Escape's YouTube Shorts experiment, subject to Richard's consent and publishing approval
 - Publish only through approved workflow
 - Track traffic, engagement, cost, and conversion
 - Review weekly
