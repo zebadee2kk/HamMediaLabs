@@ -24,6 +24,14 @@ Track all potential providers for HamMediaLabs.
 - Static
 - Ghost
 
+### Avatar & voice
+- HeyGen
+- Synthesia
+- D-ID
+- Tavus
+- Captions / Hedra
+- Local fallback: open-source talking-head + local TTS
+
 ### Social
 - X
 - TikTok
@@ -39,6 +47,11 @@ Track all potential providers for HamMediaLabs.
 - API access
 - Ban risk
 - Scaling potential
+
+### Avatar-specific criteria
+- Likeness rights model
+- Voice-clone consent flow
+- Synthetic-media labelling / watermarking support
 
 ## Rule
 No provider should become a single point of failure unless ROI justifies it.

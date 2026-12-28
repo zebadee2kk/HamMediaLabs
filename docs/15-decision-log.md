@@ -588,3 +588,19 @@ npm audit still lists css-what and domutils, reached through svgo, with no forwa
 
 ### Revisit date:
 2027-03-27 (quarterly platform refresh), or when svgo or Astro ships a fix.
+### Date: 2026-12-28
+### Decision:
+Add a digital avatar presenter capability as a gated pilot, not a workflow change. Phase 0 is research only: shortlist avatar/voice providers, confirm likeness and voice-clone consent requirements, and verify synthetic-media disclosure tooling per platform. No spend, no likeness use, and no publishing until the consent gate and pilot gate criteria in `docs/digital-avatar-video-pilot-plan.md` are met. One 30–60 second pilot video, lowest-cost tier, one channel, 4 weeks of measurement, then scale/hold/kill.
+
+### Reasoning:
+A prominent creator in this niche presents entirely as an AI clone of himself, which suggests the format can carry explainer content credibly. It could serve TheITRevolution updates, Ricambio explainers, LinkedIn clips, and project demos. But avatar production has real rights, consent, and platform-labelling risk, and the cost-control plan requires bounded experiments — so the gate is written before any provider is touched.
+
+### Alternatives considered:
+Skip avatars entirely (rejected: format is now common in the niche and one cheap pilot answers it); adopt a full paid pipeline immediately (rejected: violates the £50/month ceiling and adds consent risk before value is proven).
+
+### Risks:
+Likeness/voice consent and platform synthetic-media rules change frequently — verified at publish time, not from memory. Avatar quality can read as uncanny and damage brand voice; the quality rubric and single-pilot scope contain this.
+
+### Revisit date:
+At the 4-week pilot measurement review, or at the next quarterly platform refresh if the pilot does not start.
+---

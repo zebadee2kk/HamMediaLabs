@@ -28,5 +28,8 @@
 - Scale winning brand
 - Convert learnings into reusable playbooks
 
+## Stretch capability (gated)
+- Digital avatar presenter pilot — research and consent gate only; no spend or publishing until `docs/digital-avatar-video-pilot-plan.md` gate criteria pass.
+
 ## Success target
 By day 90, HamMediaLabs should have one reusable operating system, three tested brand experiments, and a clear decision on what to scale next.
